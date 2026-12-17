@@ -90,7 +90,7 @@ Discover our flagship open-source software:
     <td width="50%" valign="top" align="center">
       <br/>
       <a href="https://github.com/cmjcode/ducad">
-        <img src="assets/logo_ducad.png" alt="Ducad Logo" width="180"/>
+        <img src="assets/logo.png" alt="Ducad Logo" width="180"/>
       </a>
       <h3><a href="https://github.com/cmjcode/ducad">Ducad</a></h3>
       <p align="center">
