@@ -110,6 +110,30 @@ Discover our flagship open-source software:
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top" align="center">
+      <br/>
+      <a href="https://github.com/cmjcode/CMJ-TypingGame">
+        <img src="assets/logo_typing_game.png" alt="CMJ-TypingGame Logo" width="180"/>
+      </a>
+      <h3><a href="https://github.com/cmjcode/CMJ-TypingGame">CMJ-TypingGame</a></h3>
+      <p align="center">
+        <a href="https://github.com/cmjcode/CMJ-TypingGame"><img src="https://img.shields.io/badge/GitHub-CMJ--TypingGame-0969da?style=flat-square&logo=github" alt="CMJ-TypingGame Repo"/></a>
+        <img src="https://img.shields.io/badge/Status-Active%20Development-success?style=flat-square" alt="Status"/>
+      </p>
+      <p align="left">
+        <strong>100% offline native desktop typing adventure for kids (ages 4–10).</strong> Powered by Rust + Tauri v2 and Svelte 5 + TypeScript, featuring interactive jungle-themed lessons, animated mascots, and child-friendly visual keyboard guidance.
+      </p>
+      <ul align="left">
+        <li>⌨️ 3 age-adaptive bilingual tracks (EN / ID) across 18 interactive lessons</li>
+        <li>🐾 Animated SVG mascots with star-unlockable accessories &amp; visual finger guide</li>
+        <li>🔊 100% offline Web Audio API synthesizer, OS speech synthesis &amp; atomic local save</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/cmjcode/CMJ-TypingGame"><strong>Explore CMJ-TypingGame Repository →</strong></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
